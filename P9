@@ -1,0 +1,22 @@
+Prgram 7
+
+
+Cd "fld path"
+Git clone "git hub"
+Cd "inside path"
+Git log v1.0
+Git tag v1.0
+Git push origin v1.0
+Git log v2.0 'address of git log'
+Git push origin v2.0
+Git tag
+Git show v1.0
+Git tag v2.0
+
+
+Program 8 
+Git cherry-pick 'address of git log'
+Git cherry-pick 'address of git log'
+
+Program 9
+Git log -n 1 --pretty=format:"%h-%an,%ar:%s" address number
